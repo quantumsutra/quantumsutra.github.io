@@ -73,12 +73,16 @@ nav,.tools,.actions {display:flex;align-items:center}
 .icon-btn {width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .icon-btn:hover {background:#ffffff09}
 .burger {display:none}
-footer {border-top:1px solid var(--rule);margin-top:94px}
-footer .byline {display:flex;justify-content:center;flex-wrap:wrap;gap:4px 8px;min-height:106px;color:var(--muted);font-size:16px}
+footer {border-top:1px solid var(--rule);margin-top:94px;text-align:center;padding:28px 0 21px;color:var(--muted)}
+footer .byline {display:flex;justify-content:center;flex-wrap:wrap;gap:4px 8px;font-size:16px}
 footer .byline span a {color:var(--gold)}
 footer .byline span a:hover {color:var(--ink)}
 footer .brand {font-size:23px;color:#e3dacb}
 footer .brand img {width:32px}
+footer .doi {display:inline-flex;align-items:center;gap:7px;padding:8px 0;font-size:15px}
+footer .doi-id {color:var(--gold);white-space:nowrap}
+footer .doi-prefix {display:none}
+footer .doi:is(:hover,:focus-visible) .doi-id {text-decoration:underline;text-underline-offset:3px}
 
 /* The three collections */
 .home {
@@ -285,6 +289,8 @@ details li+li {margin-top:10px}
 .pairings {margin-top:52px}
 .pairings p {margin-bottom:20px;color:var(--gold)}
 .about .page-title {margin-bottom:46px}
+.guide-links {display:flex;flex-wrap:wrap;gap:6px 32px}
+.guide-links a:hover {color:var(--ink)}
 .about .intro {font:400 clamp(29px,2.4vw,38px)/1.35 var(--serif);color:var(--ink);margin-bottom:24px}
 .covers {display:grid;grid-template-columns:repeat(3,1fr);gap:6%;margin:50px auto;width:85%}
 .covers img {width:100%;aspect-ratio:5/8;border-radius:3px;box-shadow:0 12px 38px #0009;transition:transform .25s}
@@ -407,8 +413,8 @@ html:not(:lang(en)) .about .intro {line-height:1.55}
   .parallel {padding:22px 0}
   .parallel .sa {font-size:20px}
   .parallel .meaning {font-size:17px}
-  footer {margin-top:55px}
-  footer .byline {min-height:80px;padding:18px 0;font-size:15px;text-align:center}
+  footer {margin-top:55px;padding:21px 0 14px}
+  footer .byline {font-size:15px}
   footer .brand,.home footer .brand {font-size:20px}
   footer .brand img {width:26px}
   .inner {padding-top:43px}
@@ -521,4 +527,35 @@ html:not(:lang(en)) :is(.roman,dt) {font-family:Georgia,Source,serif}
   .opening figcaption {text-align:center}
   .opening>summary {padding-block:14px}
   .plate-view.zoomed img {width:max(175%,800px)}
+}
+
+/* Keep the website credit and its resolvable link together in saved PDFs. */
+@media print {
+  :root {color-scheme:light;--rule:#ccc}
+  body {background:white}
+  body,main *,footer,footer * {color:#171717!important;text-shadow:none!important}
+  #masthead,.pager,.read-tools,.stepper,.field-toggle,.card-link,.guide-links,.enlarge svg,footer .doi svg,
+  .reading-bar svg,.parallel svg,summary svg,details:not([open]),.verse::before,.book-title::before,.hero::before {display:none}
+  main {min-height:0}
+  .prose figure,.verse,.row,.parallel,.layers,footer {break-inside:avoid}
+  .prose h2,summary {break-after:avoid}
+  .prose figure img {max-height:50vh;object-fit:contain}
+  .reading-bar {padding:0 0 6pt}
+  .verse {padding:20pt 0}
+  /* Flatten the printed covers so the 3D back faces cannot mask the artwork. */
+  .layers {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .layer-card {display:flex;text-align:center}
+  .book-display {width:80%}
+  .book-stage {perspective:none}
+  .layers .volume,.layers .book-front {transform:none!important;transform-style:flat;backface-visibility:visible}
+  .volume>span:not(.book-front),.volume::before,.book-front::before,.book-front::after,
+  .book-display::before,.book-display::after {display:none}
+  .card-text {align-items:center;padding:10pt 0 0}
+  .layer-card h2 {font-size:16pt}
+  .layer-no {letter-spacing:0}
+  .threads {break-inside:avoid}
+  .divider {margin:20pt 0}
+  footer {margin-top:20pt;padding:10pt 0 0}
+  footer .doi {font-size:11pt;padding:2pt 0}
+  footer .doi-prefix {display:inline}
 }

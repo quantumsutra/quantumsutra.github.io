@@ -1,8 +1,11 @@
 'use strict';
 
 const $ = selector => document.querySelector(selector);
+const websiteDOI = $('meta[name="citation_doi"]').content;
 const layers = ['quantum', 'genome', 'connectome'];
 const paths = {
+  external: '<path d="M5 19 19 5M6 5h13v13"/>',
+  download: '<path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>',
   expand: '<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',
   search: '<circle cx="10.5" cy="10.5" r="7.6"/><path d="m16 16 5.1 5.1"/>',
   bookmark: '<path d="M5 4a1.6 1.6 0 0 1 1.6-1.6h10.8A1.6 1.6 0 0 1 19 4v17.5l-7-4.8-7 4.8Z"/>',
@@ -88,7 +91,12 @@ function chromeFor(route) {
   </div>`;
   $('#footer').innerHTML = `<p class="byline">
     ${brand()} <span>${t.footerBy} <a href="#/about">${t.author}</a> <span role="img" aria-label="${t.copyright}" title="${t.copyright}">©</span></span>
-  </p>`;
+  </p>
+  <a class="doi" href="https://doi.org/${websiteDOI}" target="_blank" rel="noopener noreferrer" title="${t.zenodo}">
+    <span lang="en">Zenodo DOI</span>
+    <span class="doi-id" dir="ltr"><span class="doi-prefix">https://doi.org/</span>${websiteDOI}</span>
+    ${icon('external',14)}<span class="sr">${t.zenodo}</span>
+  </a>`;
 }
 
 // The three petitions are epigraphs. Their order here follows the books.
@@ -352,12 +360,16 @@ function bookmarks() {
 }
 
 function about() {
+  const local = location.protocol === 'file:';
   return `<article class="inner narrow about">
     <div class="page-title"><h1>${t.about}</h1><p>${t.by}</p></div>
     <div class="prose"><p class="intro">${t.intro}</p><p>${t.story}</p></div>
     <div class="covers">${layers.map((key,i)=>`<a class="${key}" href="#/${key}"><img src="assets/covers/${key}-${lang}.jpg" alt="${t.books[i]}" loading="lazy"><span>${t.layers[i]}${icon('right',17)}</span></a>`).join('')}</div>
     <div class="prose"><p class="theme-source">${t.themeSource} <cite lang="sa">बृहदारण्यकोपनिषद् १.३.२८</cite></p><h2>${t.reading}</h2><p>${t.guide}</p><p>${t.note}</p>
-      <a class="inline-link" href="#/quantum/18.5">${t.layers[0]} ${digits("18.5")} ${icon('right',21)}</a>
+      <div class="guide-links">
+        <a class="inline-link" href="#/quantum/18.5">${t.layers[0]} ${digits("18.5")} ${icon('right',21)}</a>
+        <a class="inline-link" href="README.md" ${local ? 'target="_blank" rel="noopener"' : 'download="README.md"'}>${icon(local ? 'external' : 'download',19)} ${t.guideFile}</a>
+      </div>
     </div>
   </article>`;
 }
@@ -693,7 +705,7 @@ document.addEventListener('click', event => {
     window.scrollTo(0,0);
     return;
   }
-  if (link && !event.defaultPrevented) {
+  if (link?.getAttribute('href')?.startsWith('#/') && !event.defaultPrevented) {
     if (dialog.open) dialog.close();
     if (link.hash===location.hash) {
       if (!showLinkedSection()) window.scrollTo(0,0);

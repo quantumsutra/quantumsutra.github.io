@@ -1,0 +1,40 @@
+# Quantum Sutra
+
+Read 324 Sanskrit sutras on matter, life and mind in English, Hindi or Nepali. Each reading pairs the Sanskrit with a translation, word meanings, an illustration and scientific commentary.
+
+If you have the website files, open [index.html](index.html) in a browser. Keep the files and folders together when you move the site. Reading and search work offline. Opening the Zenodo link requires an internet connection.
+
+## How to cite the website
+
+> Dibakar Sigdel. *Quantum Sutra* (website). Zenodo. <https://doi.org/10.5281/zenodo.25878717>
+
+This DOI identifies the website in all three languages. To cite a reading, add the book title, sutra number and language, for example *The Quantum Sutras*, 18.5, Hindi. Keep the website credit and DOI with any excerpts or documents you share. The full link appears at the end of pages printed or saved as PDF from the browser.
+
+## हिन्दी
+
+ऊपर **हिन्दी में पढ़ें** चुनें। **सूत्र-सूची** से पुस्तक और अध्याय चुनकर कोई भी सूत्र खोलें। भाषा बदलने पर वही सूत्र खुला रहेगा। किसी सूत्र का संदर्भ देते समय ऊपर दिए गए वेबसाइट के DOI के साथ पुस्तक का नाम, सूत्र संख्या और भाषा भी लिखें।
+
+## नेपाली
+
+माथि **नेपालीमा पढ्नुहोस्** छान्नुहोस्। **सूत्रसूची** बाट पुस्तक र अध्याय छानेर कुनै पनि सूत्र खोल्नुहोस्। भाषा फेर्दा पनि उही सूत्र खुला रहन्छ। कुनै सूत्रको सन्दर्भ दिँदा माथि दिइएको वेबसाइटको DOI सँगै पुस्तकको नाम, सूत्र सङ्ख्या र भाषा पनि लेख्नुहोस्।
+
+## Reading
+
+Each of Dibakar Sigdel’s three books has 18 chapters, 108 Sanskrit sutras and 27 worked examples. Choose a book on the home page or use the Sutra Index. Open a chapter introduction to see the accompanying illustration and text, or choose one of the six sutras straight away.
+
+| Book | Sample reading | Opening verse |
+| --- | --- | --- |
+| The Quantum Sutras | [18.5](index.html#/quantum/18.5) | असतो मा सद्गमय । |
+| The Genome Sutras | [2.1](index.html#/genome/2.1) | मृत्योर्मामृतं गमय । |
+| The Connectome Sutras | [18.2](index.html#/connectome/18.2) | तमसो मा ज्योतिर्गमय । |
+
+- Each reading contains the Sanskrit, IAST transliteration, translation, word meanings, illustration, caption, commentary and any cited works. Expand **A closer look** where available. Select any illustration to enlarge it and zoom in for detail.
+- Choose a language in the fixed navigation bar. The interface, verse meanings, covers, chapter introductions, translations, word meanings, commentary and illustrations switch together. The reader keeps your place and preserves open sections. Sanskrit, IAST and bibliography entries follow the books. Select **Read in English** to switch back.
+- In an 8.4-second cycle, light rises vertically from a broad blue Quantum base through the green Genome core to a narrow violet Connectome tip. Each book glows in its own color as the light reaches its layer. The glows follow the same clock even when only the books are visible. Use the button beside the field to pause or resume both effects. The animation starts paused when the device requests reduced motion and stops while both the field and books are out of view.
+- Hover over a book or focus it with Tab to see the cover straight on. Select it to open the book.
+- Hover over a verse beside the field or focus it with Tab for its meaning. Press Escape to dismiss it. On a touchscreen, tap a verse once to read the meaning and again to enter the book. The three verses are opening epigraphs from the Bṛhadāraṇyaka Upaniṣad 1.3.28.
+- The search icon or `/` searches the selected edition, including chapter introductions, word meanings, commentary, illustration captions, worked examples and source titles. Results in an introduction or worked example open that section for you. Try `18.5`, `१८.५`, `urja` or `energy`.
+- Left and right arrow keys move between chapters or sutras. Bookmark a sutra to save it in this browser. The language preference and bookmarks use browser storage.
+- **Across the layers** links readings from all three books through four scientific questions. Linked sutra numbers in the commentary follow the book numbering. Use the browser’s Back button to return.
+
+The reader includes the chapter texts and worked examples. The separate book front matter, glossaries and appendices remain in the book editions.
