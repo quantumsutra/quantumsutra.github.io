@@ -1,0 +1,88 @@
+/* Align the labels with the three cores of a continuous plume. */
+.home .hero::before {
+  background-position:center top;
+  background-size:100% 75%;
+  mask-image:linear-gradient(to bottom,#000b,#000 15%,#000 29%,transparent 67%);
+}
+.home .hero-text {z-index:1}
+.rising-field {
+  --span:min(48vw,625px);
+  --height:clamp(84px,min(7.7vw,10.6vh),116px);
+  --rule-size:clamp(32px,5.1vw,83px);
+  position:relative;width:min(100%,1260px);
+  margin:clamp(17px,2.6vh,38px) auto clamp(10px,1.5vh,22px);
+  padding-block:8px;
+  isolation:isolate;
+}
+.field-art {
+  display:block;position:absolute;inset:0;margin:auto;
+  width:calc(var(--span) * 1.12);height:100%;pointer-events:none;
+  mask-image:linear-gradient(transparent,#000 9%,#000 88%,transparent);
+}
+.field-level {
+  --pulse:0;
+  position:relative;
+  display:grid;grid-template-columns:1fr var(--span) 1fr;
+  height:var(--height);align-items:center;
+}
+.field-level:has(.verse-tip:not([hidden])) {z-index:3}
+.invocation {
+  grid-column:3;justify-self:start;
+  display:flex;align-items:center;min-height:44px;color:var(--accent);border-radius:6px;
+  text-shadow:0 1px 7px #030712,0 0 18px rgba(var(--rgb),calc(.12 + var(--pulse) * .83));
+}
+.invocation .petition {font-size:clamp(20px,1.86vw,30px);padding-top:.24em}
+.layer-caption {
+  position:absolute;right:calc(50% + var(--span) / 2);top:50%;
+  transform:translateY(-50%);display:flex;align-items:center;min-height:44px;
+  font:600 clamp(27px,2.45vw,39px)/1.1 var(--serif);letter-spacing:.004em;
+}
+html:not(:lang(en)) .layer-caption {font:400 clamp(23px,2.04vw,32px)/1.45 Tiro,serif;padding-top:.23em}
+.layer-caption::after,.invocation .petition::before {
+  content:"";position:absolute;top:50%;left:calc(100% + 16px);height:8px;width:var(--rule-size);
+  background:linear-gradient(90deg,currentColor,rgba(var(--rgb),.04));
+  clip-path:polygon(0 50%,4px 0,8px 44%,100% 44%,100% 56%,8px 56%,4px 100%);
+  transform:translateY(-50%);opacity:calc(.68 + var(--pulse)*.32);
+}
+.invocation .petition::before {left:auto;right:calc(100% + 16px);transform:translateY(-50%) scaleX(-1)}
+.invocation:is(:hover,:focus-visible) {color:#fff;text-shadow:0 0 16px rgba(var(--rgb),.85)}
+.invocation:focus-visible .layer-caption {outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.field-toggle {
+  position:absolute;z-index:1;right:0;bottom:-2px;
+  width:42px;height:42px;border-radius:50%;color:#a6b0c3;
+}
+.field-toggle::before {content:"";position:absolute;inset:5px;border:1px solid #c2cfe437;border-radius:50%}
+.field-toggle:is(:hover,:focus-visible) {color:var(--gold)}
+.field-toggle:is(:hover,:focus-visible)::before {border-color:currentColor}
+.field-toggle.paused .pause,.field-toggle:not(.paused) .play {display:none}
+@media (max-width:1080px) {
+  .rising-field {--span:44vw;--rule-size:3.8vw;--height:clamp(77px,9vw,94px)}
+  .field-toggle {bottom:-16px}
+}
+@media (max-width:800px) {
+  .rising-field {--span:41vw;--rule-size:3.3vw}
+  .invocation .petition {font-size:19px}
+  .layer-caption {font-size:25px}
+}
+@media (max-width:700px) {
+  .home .hero::before {
+    background-size:119% 58%;mask-image:linear-gradient(transparent,black 18%,black 32%,transparent 56%);
+  }
+  .rising-field {
+    --height:clamp(82px,18vw,99px);
+    --span:51%;
+    width:min(100%,510px);margin:10px auto 11px;padding-block:5px;
+  }
+  .field-art {width:var(--span);right:auto}
+  .field-level {grid-template-columns:var(--span) auto}
+  .invocation {grid-column:2;flex-direction:column;align-items:flex-start;gap:5px;padding:8px 0 4px 4px}
+  .layer-caption,html:not(:lang(en)) .layer-caption {
+    position:static;transform:none;min-height:0;
+    padding:0;font:600 clamp(11px,2.9vw,14px)/1.25 var(--sans);
+    text-transform:uppercase;letter-spacing:.16em;
+  }
+  html:not(:lang(en)) .layer-caption {font-size:clamp(14px,3.8vw,17px);letter-spacing:0;font-weight:400}
+  .invocation .petition {font-size:clamp(16px,4.52vw,23px);padding:0}
+  .layer-caption::after,.invocation .petition::before {display:none}
+  .field-toggle {right:-8px;bottom:-17px}
+}
