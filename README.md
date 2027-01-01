@@ -1,5 +1,13 @@
 # Quantum Sutra
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25878717.svg)](https://doi.org/10.5281/zenodo.25878717)
+[![Author Dibakar Sigdel](https://img.shields.io/badge/Author-Dibakar%20Sigdel-966719.svg)](index.html#/about)
+[![Languages English, Hindi and Nepali](https://img.shields.io/badge/Languages-English%20%C2%B7%20Hindi%20%C2%B7%20Nepali-455a78.svg)](index.html)
+
+[![Quantum · 108 sutras](https://img.shields.io/badge/Quantum-108%20sutras-2364b5.svg)](index.html#/quantum)
+[![Genome · 108 sutras](https://img.shields.io/badge/Genome-108%20sutras-087951.svg)](index.html#/genome)
+[![Connectome · 108 sutras](https://img.shields.io/badge/Connectome-108%20sutras-7141b8.svg)](index.html#/connectome)
+
 Read 324 Sanskrit sutras on matter, life and mind in English, Hindi or Nepali. Each reading pairs the Sanskrit with a translation, word meanings, an illustration and scientific commentary.
 
 If you have the website files, open [index.html](index.html) in a browser. Keep the files and folders together when you move the site. Reading and search work offline. Opening the Zenodo link requires an internet connection.
