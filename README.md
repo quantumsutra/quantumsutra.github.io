@@ -1,6 +1,7 @@
 # Quantum Sutra
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25878717.svg)](https://doi.org/10.5281/zenodo.25878717)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-287e86.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Author Dibakar Sigdel](https://img.shields.io/badge/Author-Dibakar%20Sigdel-966719.svg)](index.html#/about)
 [![Languages English, Hindi and Nepali](https://img.shields.io/badge/Languages-English%20%C2%B7%20Hindi%20%C2%B7%20Nepali-455a78.svg)](index.html)
 
@@ -18,13 +19,23 @@ If you have the website files, open [index.html](index.html) in a browser. Keep 
 
 This DOI identifies the website in all three languages. To cite a reading, add the book title, sutra number and language, for example *The Quantum Sutras*, 18.5, Hindi. Keep the website credit and DOI with any excerpts or documents you share. The full link appears at the end of pages printed or saved as PDF from the browser.
 
+## License
+
+Copyright © Dibakar Sigdel. The website is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially. Give appropriate credit, link to the license and indicate any changes.
+
+See [LICENSE.txt](LICENSE.txt) for the full terms and how they apply to material shared with the books. The bundled fonts retain their own licenses in `assets/fonts/`.
+
 ## हिन्दी
 
 ऊपर **हिन्दी में पढ़ें** चुनें। **सूत्र-सूची** से पुस्तक और अध्याय चुनकर कोई भी सूत्र खोलें। भाषा बदलने पर वही सूत्र खुला रहेगा। किसी सूत्र का संदर्भ देते समय ऊपर दिए गए वेबसाइट के DOI के साथ पुस्तक का नाम, सूत्र संख्या और भाषा भी लिखें।
 
+[CC BY 4.0](LICENSE.txt) के तहत आप सामग्री साझा कर सकते हैं और उसमें बदलाव कर सकते हैं, व्यावसायिक उपयोग के लिए भी। लेखक को श्रेय दें, लाइसेंस का लिंक दें और किए गए बदलावों का उल्लेख करें।
+
 ## नेपाली
 
 माथि **नेपालीमा पढ्नुहोस्** छान्नुहोस्। **सूत्रसूची** बाट पुस्तक र अध्याय छानेर कुनै पनि सूत्र खोल्नुहोस्। भाषा फेर्दा पनि उही सूत्र खुला रहन्छ। कुनै सूत्रको सन्दर्भ दिँदा माथि दिइएको वेबसाइटको DOI सँगै पुस्तकको नाम, सूत्र सङ्ख्या र भाषा पनि लेख्नुहोस्।
+
+[CC BY 4.0](LICENSE.txt) अन्तर्गत तपाईंले व्यावसायिक प्रयोजनका लागि समेत सामग्री साझा गर्न र परिमार्जन गर्न सक्नुहुन्छ। लेखकलाई श्रेय दिनुहोस्, इजाजतपत्रको लिङ्क दिनुहोस् र आफूले गरेका परिवर्तनहरू उल्लेख गर्नुहोस्।
 
 ## Reading
 
