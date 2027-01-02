@@ -397,7 +397,11 @@ function about() {
 }
 
 function normalize(text) {
+  // Readers can search with a familiar spelling or omit the final halant.
   return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u093c\u200c\u200d]/g,'')
+    .replace(/क्वा(?:ं|न्|ण्)टम्?/g, devanagariLayers[0])
+    .replace(/ज[िी]नोम्?(?!ि)/g, devanagariLayers[1])
+    .replace(/कनेक्टोम्?/g, devanagariLayers[2])
     .replace(/[०-९]/g,c=>String(c.charCodeAt(0)-0x0966)).replace(/\s+/g,' ').trim();
 }
 
