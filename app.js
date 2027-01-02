@@ -2,6 +2,7 @@
 
 const $ = selector => document.querySelector(selector);
 const websiteDOI = $('meta[name="citation_doi"]').content;
+const licenseURL = $('link[rel="license"]').href;
 const layers = ['quantum', 'genome', 'connectome'];
 const paths = {
   external: '<path d="M5 19 19 5M6 5h13v13"/>',
@@ -92,11 +93,16 @@ function chromeFor(route) {
   $('#footer').innerHTML = `<p class="byline">
     ${brand()} <span>${t.footerBy} <a href="#/about">${t.author}</a> <span role="img" aria-label="${t.copyright}" title="${t.copyright}">©</span></span>
   </p>
-  <a class="doi" href="https://doi.org/${websiteDOI}" target="_blank" rel="noopener noreferrer" title="${t.zenodo}">
-    <span lang="en">Zenodo DOI</span>
-    <span class="doi-id" dir="ltr"><span class="doi-prefix">https://doi.org/</span>${websiteDOI}</span>
-    ${icon('external',14)}<span class="sr">${t.zenodo}</span>
-  </a>`;
+  <div class="publication-links">
+    <a class="doi" href="https://doi.org/${websiteDOI}" target="_blank" rel="noopener noreferrer" title="${t.zenodo}">
+      <span lang="en"><span class="zenodo-label">Zenodo </span>DOI</span>
+      <span class="doi-id" dir="ltr"><span class="doi-prefix">https://doi.org/</span>${websiteDOI}</span>
+      ${icon('external',14)}<span class="sr">${t.zenodo}</span>
+    </a>
+    <a class="license" href="${licenseURL}" target="_blank" rel="license noopener noreferrer" title="${t.license}">
+      <span lang="en">CC BY 4.0</span>${icon('external',14)}<span class="sr">${t.license}</span>
+    </a>
+  </div>`;
 }
 
 // The three petitions are epigraphs. Their order here follows the books.
@@ -132,6 +138,14 @@ function risingField() {
   </div>`;
 }
 
+function downloadBook(key, code = lang, compact = false) {
+  const filename = `${key}-sutras-${code}.pdf`;
+  const label = `${t.download} · ${t.books[layers.indexOf(key)]} · ${languages[code]}`;
+  const text = compact ? `<span lang="${code}">${languages[code]}</span>` : t.download;
+  return `<a class="book-download" href="downloads/${filename}" download="${filename}" hreflang="${code}"
+    type="application/pdf" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${icon('download',17)}${text}</a>`;
+}
+
 function home() {
   return `<div class="hero">
     <div class="hero-text">
@@ -142,7 +156,7 @@ function home() {
     ${risingField()}
   </div>
   <div class="layers shell">
-    ${layers.map((key,i) => `<a class="layer-card ${key}" href="#/${key}">
+    ${layers.map((key,i) => `<article class="layer-card ${key}">
       <div class="book-display" aria-hidden="true">
         <span class="book-stage">
           <span class="volume">
@@ -158,9 +172,10 @@ function home() {
       <div class="card-text">
         <div class="layer-no smallcaps">${t.layer} ${pad(i+1)} · ${t.layers[i]}</div>
         <h2>${t.subjects[i]}</h2>
-        <span class="card-link">${t.open} ${icon('right',21)}</span>
+        <a class="card-link" href="#/${key}" aria-label="${t.books[i]} · ${t.open}">${t.open} ${icon('right',21)}</a>
+        ${downloadBook(key)}
       </div>
-    </a>`).join('')}
+    </article>`).join('')}
   </div>
   <section class="threads shell">
     <div class="divider" aria-hidden="true"></div>
@@ -233,6 +248,7 @@ function chapter(key, number) {
       <h1>${t.books[layers.indexOf(key)]}</h1>
       <button type="button" class="book-invocation embellished" aria-labelledby="verse-${key}" aria-describedby="tip-${key}">${verseLabel(key)}</button>
       <p>${digits(108)} ${t.sutras} &nbsp; · &nbsp; ${digits(18)} ${t.chapters}</p>
+      ${downloadBook(key)}
     </div>
     ${layerMenu(key)}
     <div class="chapter-head">
@@ -365,6 +381,12 @@ function about() {
     <div class="page-title"><h1>${t.about}</h1><p>${t.by}</p></div>
     <div class="prose"><p class="intro">${t.intro}</p><p>${t.story}</p></div>
     <div class="covers">${layers.map((key,i)=>`<a class="${key}" href="#/${key}"><img src="assets/covers/${key}-${lang}.jpg" alt="${t.books[i]}" loading="lazy"><span>${t.layers[i]}${icon('right',17)}</span></a>`).join('')}</div>
+    <section class="prose book-files" aria-labelledby="pdf-title">
+      <h2 id="pdf-title">${t.downloads}</h2>
+      ${layers.map((key,i) => `<div class="download-row ${key}"><h3>${t.books[i]}</h3>
+        ${['en','hi','ne'].map(code => downloadBook(key,code,true)).join('')}
+      </div>`).join('')}
+    </section>
     <div class="prose"><p class="theme-source">${t.themeSource} <cite lang="sa">बृहदारण्यकोपनिषद् १.३.२८</cite></p><h2>${t.reading}</h2><p>${t.guide}</p><p>${t.note}</p>
       <div class="guide-links">
         <a class="inline-link" href="#/quantum/18.5">${t.layers[0]} ${digits("18.5")} ${icon('right',21)}</a>

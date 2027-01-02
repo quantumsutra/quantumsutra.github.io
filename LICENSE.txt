@@ -1,4 +1,4 @@
-Quantum Sutra — Website
+Quantum Sutra — Website and downloadable books
 Copyright © Dibakar Sigdel
 https://doi.org/10.5281/zenodo.25878717
 
@@ -7,14 +7,15 @@ https://creativecommons.org/licenses/by/4.0/
 
 Scope
 
-Dibakar Sigdel licenses the original material in this website release
-under CC BY 4.0 to the extent that he holds the rights to do so. This
-covers the English, Hindi and Nepali editions of the website.
+Dibakar Sigdel licenses all original material in this website release
+and its nine downloadable books under CC BY 4.0 to the extent that
+he holds the rights to do so. This includes The Quantum Sutras,
+The Genome Sutras and The Connectome Sutras in English, Hindi and Nepali.
 
-You may reuse the licensed sutras, translations, commentaries and
-illustrations in any format, including when the same material appears
-in a book. This notice does not extend to additional material found
-only in the separate book editions.
+The license covers each PDF in full, including original material found
+only in the books, such as prefaces, glossaries and appendices. You may
+reuse the licensed material in any format. The DOI above identifies the
+website that distributes the books.
 
 The fonts in assets/fonts/ have their own SIL Open Font License 1.1
 notices. Third-party works, external badges and cited publications
@@ -29,7 +30,8 @@ https://doi.org/10.5281/zenodo.25878717
 Licensed under CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
 
-If you made changes, describe them alongside the credit.
+For a book, include its title and language in the credit. If you made
+changes, indicate them alongside the credit.
 
 -----------------------------------------------------------------------
 Creative Commons legal text

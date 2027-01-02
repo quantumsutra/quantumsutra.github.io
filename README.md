@@ -13,6 +13,16 @@ Read 324 Sanskrit sutras on matter, life and mind in English, Hindi or Nepali. E
 
 If you have the website files, open [index.html](index.html) in a browser. Keep the files and folders together when you move the site. Reading and search work offline. Opening the Zenodo link requires an internet connection.
 
+## Download the books
+
+Choose **Download PDF** under a book on the home page to get it in the current language. The [About page](index.html#/about) lists all nine editions. Each PDF has 350 pages, including the cover and a license notice on page 4.
+
+| Book | English | हिन्दी | नेपाली |
+| --- | --- | --- | --- |
+| The Quantum Sutras | [English PDF](downloads/quantum-sutras-en.pdf) | [हिन्दी PDF](downloads/quantum-sutras-hi.pdf) | [नेपाली PDF](downloads/quantum-sutras-ne.pdf) |
+| The Genome Sutras | [English PDF](downloads/genome-sutras-en.pdf) | [हिन्दी PDF](downloads/genome-sutras-hi.pdf) | [नेपाली PDF](downloads/genome-sutras-ne.pdf) |
+| The Connectome Sutras | [English PDF](downloads/connectome-sutras-en.pdf) | [हिन्दी PDF](downloads/connectome-sutras-hi.pdf) | [नेपाली PDF](downloads/connectome-sutras-ne.pdf) |
+
 ## How to cite the website
 
 > Dibakar Sigdel. *Quantum Sutra* (website). Zenodo. <https://doi.org/10.5281/zenodo.25878717>
@@ -21,7 +31,7 @@ This DOI identifies the website in all three languages. To cite a reading, add t
 
 ## License
 
-Copyright © Dibakar Sigdel. The website is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially. Give appropriate credit, link to the license and indicate any changes.
+Copyright © Dibakar Sigdel. All original material on the website and in the nine PDFs, including the book-only sections, is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially. Give appropriate credit, link to the license and indicate any changes.
 
 See [LICENSE.txt](LICENSE.txt) for the full terms and how they apply to material shared with the books. The bundled fonts retain their own licenses in `assets/fonts/`.
 
@@ -29,13 +39,13 @@ See [LICENSE.txt](LICENSE.txt) for the full terms and how they apply to material
 
 ऊपर **हिन्दी में पढ़ें** चुनें। **सूत्र-सूची** से पुस्तक और अध्याय चुनकर कोई भी सूत्र खोलें। भाषा बदलने पर वही सूत्र खुला रहेगा। किसी सूत्र का संदर्भ देते समय ऊपर दिए गए वेबसाइट के DOI के साथ पुस्तक का नाम, सूत्र संख्या और भाषा भी लिखें।
 
-[CC BY 4.0](LICENSE.txt) के तहत आप सामग्री साझा कर सकते हैं और उसमें बदलाव कर सकते हैं, व्यावसायिक उपयोग के लिए भी। लेखक को श्रेय दें, लाइसेंस का लिंक दें और किए गए बदलावों का उल्लेख करें।
+पुस्तक के नीचे **PDF डाउनलोड करें** चुनें। वेबसाइट और नौ पीडीएफ़ की पूरी मौलिक सामग्री पर [CC BY 4.0](LICENSE.txt) लागू है। आप सामग्री साझा कर सकते हैं और उसमें बदलाव कर सकते हैं, व्यावसायिक उपयोग के लिए भी। लेखक को श्रेय दें, लाइसेंस का लिंक दें और किए गए बदलावों का उल्लेख करें।
 
 ## नेपाली
 
 माथि **नेपालीमा पढ्नुहोस्** छान्नुहोस्। **सूत्रसूची** बाट पुस्तक र अध्याय छानेर कुनै पनि सूत्र खोल्नुहोस्। भाषा फेर्दा पनि उही सूत्र खुला रहन्छ। कुनै सूत्रको सन्दर्भ दिँदा माथि दिइएको वेबसाइटको DOI सँगै पुस्तकको नाम, सूत्र सङ्ख्या र भाषा पनि लेख्नुहोस्।
 
-[CC BY 4.0](LICENSE.txt) अन्तर्गत तपाईंले व्यावसायिक प्रयोजनका लागि समेत सामग्री साझा गर्न र परिमार्जन गर्न सक्नुहुन्छ। लेखकलाई श्रेय दिनुहोस्, इजाजतपत्रको लिङ्क दिनुहोस् र आफूले गरेका परिवर्तनहरू उल्लेख गर्नुहोस्।
+पुस्तकमुनि **PDF डाउनलोड गर्नुहोस्** छान्नुहोस्। वेबसाइट र नौवटै पीडीएफका सबै मौलिक सामग्रीमा [CC BY 4.0](LICENSE.txt) लागू हुन्छ। तपाईंले व्यावसायिक प्रयोजनका लागि समेत सामग्री साझा गर्न र परिमार्जन गर्न सक्नुहुन्छ। लेखकलाई श्रेय दिनुहोस्, इजाजतपत्रको लिङ्क दिनुहोस् र आफूले गरेका परिवर्तनहरू उल्लेख गर्नुहोस्।
 
 ## Reading
 
